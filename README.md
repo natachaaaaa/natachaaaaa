@@ -21,9 +21,9 @@
 
 ## ◉ Activité
 
-<img src="docs/activity.png" width="100%" alt="Calendrier des contributions : 130 sur douze mois, 39 jours actifs">
+<img src="docs/activity.png" width="100%" alt="Calendrier des contributions : 131 sur douze mois, 40 jours actifs">
 
-**130** contributions sur les douze derniers mois, réparties sur **39** jours. Recalculé chaque jour à partir du calendrier GitHub.
+**131** contributions sur les douze derniers mois, réparties sur **40** jours. Recalculé chaque jour à partir du calendrier GitHub.
 
 <img src="docs/divider.png" width="100%" alt="">
 
